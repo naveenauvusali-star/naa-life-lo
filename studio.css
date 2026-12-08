@@ -45,12 +45,13 @@ nav a:hover, .text-link:hover { color: var(--teal-dark); text-decoration-thickne
 
 .hero { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); grid-template-areas: "copy photo"; margin-block: clamp(1rem, 3vw, 2.25rem) var(--section-space); overflow: hidden; border-radius: var(--radius); border: 1px solid var(--line); background: var(--mint); }
 .hero-copy { grid-area: copy; align-self: center; padding: clamp(1.4rem, 3.45vw, 3.25rem); }
-.hero-photo { grid-area: photo; position: relative; min-height: clamp(21rem, 34vw, 29rem); }
+.hero-photo { grid-area: photo; position: relative; margin: 0; min-height: clamp(21rem, 34vw, 29rem); }
 .hero-photo img { position: absolute; width: 100%; height: 100%; object-fit: cover; object-position: right top; }
 .kicker { margin-bottom: .65rem; color: var(--teal-dark); font-size: .85rem; font-weight: 800; letter-spacing: .06em; line-height: 1.45; }
-h1 { font-size: clamp(1.85rem, 2.65vw, 2.75rem); line-height: 1.15; }
+h1 { font-size: clamp(2.1rem, 3.25vw, 3.35rem); line-height: 1.15; }
 h1 em { color: var(--teal); font-style: normal; }
-.hero-description { margin-block: 1rem 1.4rem; color: var(--muted); }
+.hero-caption { position: absolute; inset: auto 0 0; padding: .75rem clamp(.85rem, 2vw, 1.5rem); background: rgb(8 32 32 / 78%); color: var(--white); font-size: clamp(.88rem, 1.15vw, 1rem); font-weight: 600; line-height: 1.6; }
+.hero .actions { margin-top: 1.4rem; }
 .actions { display: flex; flex-wrap: wrap; gap: .6rem; }
 
 .stories { background: var(--mint); padding-block: var(--section-space); border-block: 1px solid var(--line); }
