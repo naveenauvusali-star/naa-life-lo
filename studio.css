@@ -48,9 +48,9 @@ nav a:hover, .text-link:hover { color: var(--teal-dark); text-decoration-thickne
 .hero-photo { grid-area: photo; position: relative; min-height: clamp(21rem, 34vw, 29rem); }
 .hero-photo img { position: absolute; width: 100%; height: 100%; object-fit: cover; object-position: right top; }
 .kicker { margin-bottom: .65rem; color: var(--teal-dark); font-size: .85rem; font-weight: 800; letter-spacing: .06em; line-height: 1.45; }
-h1 { font-size: clamp(2.35rem, 4.65vw, 4.25rem); line-height: 1.15; }
+h1 { font-size: clamp(1.95rem, 3.1vw, 3.25rem); line-height: 1.15; }
 h1 em { color: var(--teal); font-style: normal; }
-.hero-english { margin-block: .85rem 1.4rem; color: var(--muted); font-size: clamp(1rem, 2vw, 1.4rem); font-weight: 700; }
+.hero-description { margin-block: 1rem 1.4rem; color: var(--muted); }
 .actions { display: flex; flex-wrap: wrap; gap: .6rem; }
 
 .stories { background: var(--mint); padding-block: var(--section-space); border-block: 1px solid var(--line); }
