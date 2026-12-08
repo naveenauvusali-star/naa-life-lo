@@ -10,7 +10,7 @@
   --gold: #efbf75;
   --line: #cbded5;
   --latin: "DM Sans", system-ui, sans-serif;
-  --telugu: "Noto Sans Telugu", system-ui, sans-serif;
+  --telugu: "DM Sans", "NTR", system-ui, sans-serif;
   --gutter: clamp(1rem, 4vw, 3.75rem);
   --section-space: clamp(2.5rem, 6vw, 5rem);
   --radius: 1.25rem;
@@ -50,7 +50,7 @@ nav a:hover, .text-link:hover { color: var(--teal-dark); text-decoration-thickne
 .kicker { margin-bottom: .65rem; color: var(--teal-dark); font-size: .85rem; font-weight: 800; letter-spacing: .06em; line-height: 1.45; }
 h1 { font-size: clamp(2.1rem, 3.25vw, 3.35rem); line-height: 1.15; }
 h1 em { color: var(--teal); font-style: normal; }
-.hero-caption { position: absolute; inset: auto 0 0; padding: .75rem clamp(.85rem, 2vw, 1.5rem); background: rgb(8 32 32 / 78%); color: var(--white); font-size: clamp(.88rem, 1.15vw, 1rem); font-weight: 600; line-height: 1.6; }
+.hero-caption { position: absolute; inset: auto 0 0; padding: .75rem clamp(.85rem, 2vw, 1.5rem); background: rgb(8 32 32 / 78%); color: var(--white); font-size: clamp(.95rem, 1.2vw, 1.08rem); font-weight: 600; line-height: 1.6; }
 .hero .actions { margin-top: 1.4rem; }
 .actions { display: flex; flex-wrap: wrap; gap: .6rem; }
 
