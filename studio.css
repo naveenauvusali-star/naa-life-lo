@@ -58,7 +58,7 @@ nav a:hover, .text-link:hover { color: var(--teal-dark); text-decoration-thickne
 }
 .hero-copy { grid-area: copy; }
 .hero-photo { grid-area: photo; margin: 0; }
-.hero-photo img { width: 100%; aspect-ratio: 1.04; object-fit: cover; object-position: 53% center; border: 1px solid #d7c9b6; border-radius: 32% 32% .45rem .45rem; }
+.hero-photo img { width: 100%; aspect-ratio: 1.04; object-fit: cover; object-position: right top; border: 1px solid #d7c9b6; border-radius: 32% 32% .45rem .45rem; }
 .hero .kicker { color: var(--hero-accent); }
 .kicker { margin-bottom: .65rem; color: var(--teal-dark); font-size: .85rem; font-weight: 800; letter-spacing: .06em; line-height: 1.45; }
 h1 { font-size: clamp(2.1rem, 3.9vw, 3.75rem); line-height: 1.06; }
