@@ -54,7 +54,7 @@ h1 em { color: var(--teal); font-style: normal; }
 .hero .actions { margin-top: 1.4rem; }
 .actions { display: flex; flex-wrap: wrap; gap: .6rem; }
 
-.stories { background: var(--mint); padding-block: var(--section-space); border-block: 1px solid var(--line); }
+.stories { background: var(--mint); padding: clamp(1.25rem, 4.5vw, 3.5rem); border: 1px solid var(--line); border-radius: var(--radius); }
 .episode-layout { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.3fr); align-items: center; gap: clamp(1.25rem, 5vw, 4.5rem); }
 .english-heading { color: var(--muted); font-size: 1.15rem; font-weight: 700; }
 .episode-copy .text-link { display: inline-flex; align-items: center; min-height: 44px; margin-top: .6rem; }
