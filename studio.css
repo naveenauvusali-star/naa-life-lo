@@ -58,6 +58,21 @@ nav a:hover, .text-link:hover { color: var(--teal-dark); text-decoration-thickne
 }
 .hero-copy { grid-area: copy; }
 .hero-photo { grid-area: photo; margin: 0; }
+.hero-portrait { position: relative; }
+.hero-badge {
+  position: absolute;
+  inset: auto clamp(.6rem, 2vw, 1.3rem) clamp(1.55rem, 3vw, 2.4rem) auto;
+  padding: .42rem .72rem;
+  border: 1px solid #d8ad65;
+  border-radius: .35rem;
+  background: #102e2a;
+  color: #ffe1a4;
+  font-size: clamp(.8rem, 1.3vw, 1rem);
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
 .hero-photo img { width: 100%; aspect-ratio: 1.04; object-fit: cover; object-position: right top; border: 1px solid #d7c9b6; border-radius: 32% 32% .45rem .45rem; }
 .hero .kicker { color: var(--hero-accent); }
 .kicker { margin-bottom: .65rem; color: var(--teal-dark); font-size: .85rem; font-weight: 800; letter-spacing: .06em; line-height: 1.45; }
