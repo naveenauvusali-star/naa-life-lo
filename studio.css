@@ -147,3 +147,5 @@ blockquote { margin-top: 1rem; padding: .7rem 1rem; border-inline-start: 4px sol
 
 .playlist-with-cover { display: grid; grid-template-columns: clamp(4.5rem, 10vw, 7.5rem) minmax(0, 1fr); align-items: center; gap: .85rem; }
 .playlist-with-cover img { width: 100%; border-radius: .6rem; }
+
+.music-channel { margin-bottom: 1rem; border-color: var(--line); background: var(--mint); }
