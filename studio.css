@@ -61,7 +61,7 @@ nav a:hover, .text-link:hover { color: var(--teal-dark); text-decoration-thickne
 .hero-portrait { position: relative; }
 .hero-badge {
   position: absolute;
-  inset: 76% auto auto 45%;
+  inset: 91.4% auto auto 43.2%;
   transform: translate(-50%, -50%);
   padding: .32rem .52rem;
   border: 1px solid #d8ad65;
