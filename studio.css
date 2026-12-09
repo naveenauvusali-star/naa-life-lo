@@ -59,6 +59,14 @@ nav a:hover, .text-link:hover { color: var(--teal-dark); text-decoration-thickne
 .hero-copy { grid-area: copy; }
 .hero-photo { grid-area: photo; margin: 0; }
 .hero-portrait { position: relative; }
+.hero-portrait::before {
+  content: "";
+  position: absolute;
+  inset: 5% 29% 49%;
+  pointer-events: none;
+  backdrop-filter: brightness(1.12) saturate(1.09);
+  mask-image: radial-gradient(ellipse closest-side, #000 60%, transparent 100%);
+}
 .hero-badge {
   position: absolute;
   inset: 91.4% auto auto 43.2%;
