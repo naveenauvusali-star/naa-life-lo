@@ -159,3 +159,19 @@ blockquote { margin-top: 1rem; padding: .7rem 1rem; border-inline-start: 4px sol
 .music-channel { margin-bottom: 1rem; border-color: var(--line); background: var(--mint); }
 
 .community { margin-top: 1rem; border-color: var(--line); background: var(--mint); }
+
+.ask-naveen-float {
+  position: fixed;
+  z-index: 10;
+  right: max(1rem, env(safe-area-inset-right));
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  display: grid;
+  place-items: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: 50%;
+  color: #fff;
+  background: #1bbd5a;
+  box-shadow: 0 .35rem 1rem #0003;
+}
+.ask-naveen-float:hover { background: #12833e; }
